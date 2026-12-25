@@ -1,0 +1,960 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yasar Memon — Data Analyst | SQL, Python & Power BI</title>
+  <meta name="description" content="Yasar Memon is a data analyst in training (BCA, 2027) who turns messy data into clear dashboards and decisions using SQL, Python, Excel, Power BI and Tableau.">
+  <meta name="author" content="Yasar Memon">
+  <meta name="theme-color" content="#060b10">
+
+  <!-- Open Graph / social -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Yasar Memon — Data Analyst">
+  <meta property="og:description" content="SQL, Python, Excel and Power BI. I clean messy data and turn it into dashboards people actually use.">
+  <meta property="og:image" content="assets/img/shopsmart-dashboard.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <script>
+    /* Set the theme before first paint so there is no flash. */
+    (function () {
+      try {
+        var saved = localStorage.getItem('ym-theme');
+        var theme = saved === 'light' || saved === 'dark'
+          ? saved
+          : (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+        document.documentElement.dataset.theme = theme;
+      } catch (e) {
+        document.documentElement.dataset.theme = 'dark';
+      }
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Yasar Memon",
+    "jobTitle": "Data Analyst",
+    "email": "mailto:memanyasar1@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Palanpur", "addressRegion": "Gujarat", "addressCountry": "IN" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Gokul Global University" },
+    "sameAs": [
+      "https://github.com/itsYasar-coder",
+      "https://www.linkedin.com/in/yasar-memon-10829137a/"
+    ],
+    "knowsAbout": ["SQL", "Python", "Microsoft Excel", "Power BI", "Tableau", "Data Analysis", "Data Visualization"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <!-- ============================== NAV ============================== -->
+  <header class="nav" id="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#home" aria-label="Yasar Memon — home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M4 19V11M9.5 19V5M15 19v-6M20.5 19V8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        </span>
+        <span class="brand-text">yasar<span>.analytics</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#process">Process</a>
+        <a href="#journey">Journey</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch to light theme" title="Toggle theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.6 6.6 0 0 0 9.8 9.8Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.2 5.2l1.4 1.4M17.4 17.4l1.4 1.4M18.8 5.2l-1.4 1.4M6.6 17.4l-1.4 1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
+        <a class="btn btn-primary btn-sm nav-cta" href="resume.html">Resume <span aria-hidden="true">↗</span></a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============================== HERO ============================== -->
+    <section class="hero" id="home">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="pill"><span class="live-dot" aria-hidden="true"></span> Open to Data Analyst internships &amp; entry-level roles</p>
+          <p class="hero-kicker">Hi, I'm Yasar Memon.</p>
+          <h1>Turning raw data into <span class="grad-text">decisions people act on.</span></h1>
+          <p class="hero-role">
+            <span class="mono">Data Analyst</span>
+            <span class="sep" aria-hidden="true">/</span> SQL
+            <span class="sep" aria-hidden="true">/</span> Python
+            <span class="sep" aria-hidden="true">/</span> Power BI
+          </p>
+          <p class="hero-sub">
+            BCA student graduating in May 2027. I clean messy datasets, model them in SQL,
+            and build dashboards in Power BI, Tableau and Python that make the next decision obvious.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">Explore my work <span aria-hidden="true">→</span></a>
+            <a class="btn btn-ghost" href="resume.html">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              View resume
+            </a>
+          </div>
+
+          <p class="hero-note">Based in Palanpur, India · Remote / Hybrid · Replies within a day</p>
+
+          <dl class="hero-stats">
+            <div><dt>Featured projects</dt><dd><b data-count="5">5</b></dd></div>
+            <div><dt>Dashboards</dt><dd><b data-count="3">3</b></dd></div>
+            <div><dt>Records processed</dt><dd><b data-count="10000">10,000</b><span>+</span></dd></div>
+            <div><dt>Tools</dt><dd><b data-count="8">8</b></dd></div>
+          </dl>
+        </div>
+
+        <!-- Hero dashboard preview -->
+        <div class="hero-art">
+          <div class="dash-glow" aria-hidden="true"></div>
+          <div class="dash" data-tilt>
+            <div class="dash-top">
+              <div class="dash-title">
+                <span class="dash-logo" aria-hidden="true"><span></span><span></span><span></span></span>
+                <div>
+                  <strong>Revenue overview</strong>
+                  <small>ShopSmart · demo data</small>
+                </div>
+              </div>
+              <div class="dash-tabs" aria-hidden="true">
+                <span>7D</span><span class="on">30D</span><span>90D</span>
+              </div>
+            </div>
+
+            <div class="dash-kpis">
+              <div class="kpi">
+                <span>Revenue</span>
+                <b>₹4.82L</b>
+                <em class="up">▲ 18.2%</em>
+              </div>
+              <div class="kpi">
+                <span>Profit</span>
+                <b>₹1.24L</b>
+                <em class="up">▲ 6.4%</em>
+              </div>
+              <div class="kpi">
+                <span>Orders</span>
+                <b>1,284</b>
+                <em class="down">▼ 2.1%</em>
+              </div>
+            </div>
+
+            <div class="dash-chart">
+              <div class="chart-head">
+                <span>Sales trend</span>
+                <span class="chart-legend"><i class="dot-a"></i>This month <i class="dot-b"></i>Last month</span>
+              </div>
+              <svg class="chart-svg" viewBox="0 0 560 220" role="img" aria-label="Line chart showing sales trending upward over the last 30 days">
+                <defs>
+                  <linearGradient id="areaFill" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#2fe3a4" stop-opacity=".38"/>
+                    <stop offset="100%" stop-color="#2fe3a4" stop-opacity="0"/>
+                  </linearGradient>
+                  <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#2fe3a4"/>
+                    <stop offset="100%" stop-color="#4cc9f0"/>
+                  </linearGradient>
+                </defs>
+                <g class="grid-lines">
+                  <line x1="0" y1="40" x2="560" y2="40"/>
+                  <line x1="0" y1="85" x2="560" y2="85"/>
+                  <line x1="0" y1="130" x2="560" y2="130"/>
+                  <line x1="0" y1="175" x2="560" y2="175"/>
+                </g>
+                <path class="chart-area" d="M0,186 C30,182 42,170 70,174 C98,178 108,156 138,160 C168,164 180,146 210,150 C240,154 250,132 280,136 C310,140 322,112 352,118 C382,124 392,92 422,102 C452,112 462,72 492,82 C522,92 536,56 560,48 L560,220 L0,220 Z" fill="url(#areaFill)"/>
+                <path class="chart-line" d="M0,186 C30,182 42,170 70,174 C98,178 108,156 138,160 C168,164 180,146 210,150 C240,154 250,132 280,136 C310,140 322,112 352,118 C382,124 392,92 422,102 C452,112 462,72 492,82 C522,92 536,56 560,48" fill="none" stroke="url(#lineGrad)" stroke-width="3" stroke-linecap="round"/>
+                <path class="chart-line-ghost" d="M0,196 C40,194 60,188 100,190 C140,192 160,180 200,182 C240,184 260,172 300,176 C340,180 360,166 400,170 C440,174 460,158 500,162 C530,165 545,154 560,152" fill="none"/>
+                <circle class="chart-dot" cx="492" cy="82" r="5"/>
+                <g class="chart-labels">
+                  <text x="0" y="214">1 Nov</text>
+                  <text x="262" y="214">15 Nov</text>
+                  <text x="512" y="214">30 Nov</text>
+                </g>
+              </svg>
+            </div>
+
+            <div class="dash-foot">
+              <span class="foot-chip"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 13 4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Data validated</span>
+              <span class="foot-insight">Electronics drives <b>70%</b> of revenue</span>
+            </div>
+          </div>
+
+          <div class="float-chip float-chip--a" aria-hidden="true"><span>SQL</span> query · 12 ms</div>
+          <div class="float-chip float-chip--b" aria-hidden="true"><span>▲ 18.2%</span> month over month</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== TOOL MARQUEE ============================== -->
+    <div class="marquee" aria-label="Tools I work with">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>SQL</span><i>◆</i><span>Python</span><i>◆</i><span>pandas</span><i>◆</i><span>Power BI</span><i>◆</i><span>Tableau</span><i>◆</i><span>Excel</span><i>◆</i><span>MySQL</span><i>◆</i><span>Power Query</span><i>◆</i><span>Git</span><i>◆</i><span>Jupyter</span><i>◆</i>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span>SQL</span><i>◆</i><span>Python</span><i>◆</i><span>pandas</span><i>◆</i><span>Power BI</span><i>◆</i><span>Tableau</span><i>◆</i><span>Excel</span><i>◆</i><span>MySQL</span><i>◆</i><span>Power Query</span><i>◆</i><span>Git</span><i>◆</i><span>Jupyter</span><i>◆</i>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============================== ABOUT ============================== -->
+    <section class="section" id="about">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span>01</span> About me</p>
+          <h2>Analytics-minded. Business-first.</h2>
+          <p class="section-sub">The best dashboard is the one that answers the question someone was already asking.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p class="lead">
+              I'm Yasar, a final-year BCA student who got into data the practical way —
+              starting with Excel, then SQL, then Python and BI tools.
+            </p>
+            <p>
+              My final-year project, <strong>ShopSmart Analytics</strong>, is a full
+              e-commerce intelligence workspace: a React front end talking to a MySQL
+              database through a read-only API, with KPI cards, trend charts, customer
+              segments and exportable reports.
+            </p>
+            <p>
+              Before that I spent time on the unglamorous part that actually matters —
+              de-duplicating exports, fixing mixed date formats, writing joins that
+              reconcile, and checking totals against the source. I like the moment a
+              messy spreadsheet becomes a number you can trust.
+            </p>
+
+            <div class="principles">
+              <div class="principle">
+                <span class="principle-ico" aria-hidden="true">◎</span>
+                <div><b>Ask first</b><p>Clarify the decision before touching the data.</p></div>
+              </div>
+              <div class="principle">
+                <span class="principle-ico" aria-hidden="true">⌁</span>
+                <div><b>Check twice</b><p>Totals, row counts and edge cases get verified.</p></div>
+              </div>
+              <div class="principle">
+                <span class="principle-ico" aria-hidden="true">↗</span>
+                <div><b>Explain simply</b><p>If a chart needs a paragraph, it needs a redesign.</p></div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="facts reveal" data-delay="120" aria-label="Quick facts">
+            <div class="facts-head">
+              <span class="mono">profile.json</span>
+              <span class="facts-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <dl class="facts-list">
+              <div><dt>Location</dt><dd>Palanpur, Gujarat, India</dd></div>
+              <div><dt>Education</dt><dd>BCA · Gokul Global University</dd></div>
+              <div><dt>Graduating</dt><dd>May 2027</dd></div>
+              <div><dt>Open to</dt><dd>Remote / Hybrid · Internship &amp; entry-level</dd></div>
+              <div><dt>Focus</dt><dd>SQL · Python · BI dashboards</dd></div>
+              <div><dt>Email</dt><dd><a href="mailto:memanyasar1@gmail.com">memanyasar1@gmail.com</a></dd></div>
+            </dl>
+            <div class="learning">
+              <p class="learning-label">Currently learning</p>
+              <div class="tags">
+                <span class="tag">Advanced SQL</span>
+                <span class="tag">DAX</span>
+                <span class="tag">Statistics</span>
+                <span class="tag">Data storytelling</span>
+              </div>
+            </div>
+            <a class="facts-cta" href="#contact">Let's work together <span aria-hidden="true">→</span></a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== SKILLS ============================== -->
+    <section class="section section--alt" id="skills">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span>02</span> Skills</p>
+          <h2>The toolkit, honestly rated.</h2>
+          <p class="section-sub">Self-assessed, not certificate-decorated. Happy to prove any of it with a live task.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M4 19V9m5 10V5m5 14v-7m5 7V8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              </span>
+              <h3>Analysis &amp; programming</h3>
+            </div>
+            <div class="skill-row"><div class="skill-label"><span>Microsoft Excel</span><b>90%</b></div><div class="bar"><i style="--lvl:90%"></i></div></div>
+            <div class="skill-row"><div class="skill-label"><span>SQL / MySQL</span><b>85%</b></div><div class="bar"><i style="--lvl:85%"></i></div></div>
+            <div class="skill-row"><div class="skill-label"><span>Python (pandas, NumPy)</span><b>78%</b></div><div class="bar"><i style="--lvl:78%"></i></div></div>
+            <div class="skill-row"><div class="skill-label"><span>Statistics &amp; validation</span><b>70%</b></div><div class="bar"><i style="--lvl:70%"></i></div></div>
+            <p class="skill-note">Pivot tables, XLOOKUP, Power Query, joins, window functions, group-bys, data profiling.</p>
+          </article>
+
+          <article class="skill-card reveal" data-delay="90">
+            <div class="skill-card-head">
+              <span class="skill-ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M4 17V9m5 8V5m5 12v-5m5 5V7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M3 21h18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </span>
+              <h3>Visualisation &amp; BI</h3>
+            </div>
+            <div class="skill-row"><div class="skill-label"><span>Power BI</span><b>80%</b></div><div class="bar"><i style="--lvl:80%"></i></div></div>
+            <div class="skill-row"><div class="skill-label"><span>Dashboard design</span><b>85%</b></div><div class="bar"><i style="--lvl:85%"></i></div></div>
+            <div class="skill-row"><div class="skill-label"><span>Tableau</span><b>72%</b></div><div class="bar"><i style="--lvl:72%"></i></div></div>
+            <div class="skill-row"><div class="skill-label"><span>Data storytelling</span><b>80%</b></div><div class="bar"><i style="--lvl:80%"></i></div></div>
+            <p class="skill-note">KPI cards, slicers, drill-through, DAX measures, category and trend visuals, report layout.</p>
+          </article>
+
+          <article class="skill-card reveal" data-delay="180">
+            <div class="skill-card-head">
+              <span class="skill-ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><ellipse cx="12" cy="6" rx="7.5" ry="3" stroke="currentColor" stroke-width="1.8"/><path d="M4.5 6v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3V6M4.5 12v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-6" stroke="currentColor" stroke-width="1.8"/></svg>
+              </span>
+              <h3>Data handling</h3>
+            </div>
+            <div class="skill-row"><div class="skill-label"><span>Data cleaning</span><b>88%</b></div><div class="bar"><i style="--lvl:88%"></i></div></div>
+            <div class="skill-row"><div class="skill-label"><span>Relational modelling</span><b>78%</b></div><div class="bar"><i style="--lvl:78%"></i></div></div>
+            <div class="skill-row"><div class="skill-label"><span>CSV / ETL workflows</span><b>80%</b></div><div class="bar"><i style="--lvl:80%"></i></div></div>
+            <div class="skill-row"><div class="skill-label"><span>REST APIs &amp; JSON</span><b>72%</b></div><div class="bar"><i style="--lvl:72%"></i></div></div>
+            <p class="skill-note">Normalisation, primary/foreign keys, API pulls, scheduled exports, reproducible scripts.</p>
+          </article>
+
+          <article class="skill-card skill-card--tools reveal" data-delay="270">
+            <div class="skill-card-head">
+              <span class="skill-ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M14.5 4.5a3.5 3.5 0 0 0-4.6 4.6l-6 6a2 2 0 1 0 2.9 2.8l6-6a3.5 3.5 0 0 0 4.6-4.6l-2.2 2.2-2.1-2.1 2.2-2.2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+              </span>
+              <h3>Tools &amp; extras</h3>
+            </div>
+            <div class="tags tags--lg">
+              <span class="tag">Git &amp; GitHub</span>
+              <span class="tag">VS Code</span>
+              <span class="tag">Jupyter Notebook</span>
+              <span class="tag">MySQL Workbench</span>
+              <span class="tag">Google Sheets</span>
+              <span class="tag">Power Query</span>
+              <span class="tag">React + Recharts</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">Figma</span>
+            </div>
+            <p class="skill-note">Comfortable building the dashboard <em>and</em> the pipeline behind it. I also build the occasional web app to present data.</p>
+            <div class="skill-quote">
+              <span aria-hidden="true">“</span>
+              <p>A number is only useful if someone trusts it — so I document where it came from.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== PROJECTS ============================== -->
+    <section class="section" id="projects">
+      <div class="wrap">
+        <div class="section-head section-head--row reveal">
+          <div>
+            <p class="eyebrow"><span>03</span> Projects</p>
+            <h2>Work that shows the thinking.</h2>
+            <p class="section-sub">Five end-to-end projects — from raw records to a dashboard someone can use.</p>
+          </div>
+          <a class="btn btn-ghost btn-sm" href="https://github.com/itsYasar-coder" target="_blank" rel="noopener">All repos <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <div class="filter-bar reveal" role="group" aria-label="Filter projects by type">
+          <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All work</button>
+          <button class="filter-btn" type="button" data-filter="bi" aria-pressed="false">BI dashboards</button>
+          <button class="filter-btn" type="button" data-filter="sql" aria-pressed="false">SQL</button>
+          <button class="filter-btn" type="button" data-filter="python" aria-pressed="false">Python</button>
+          <button class="filter-btn" type="button" data-filter="web" aria-pressed="false">Data apps</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Featured -->
+          <article class="project project--featured reveal" data-tags="bi web">
+            <div class="project-body">
+              <div class="project-topline">
+                <span class="project-badge">Featured · Final-year project</span>
+                <span class="project-year">2026</span>
+              </div>
+              <h3>ShopSmart Analytics</h3>
+              <p class="project-desc">
+                A nine-page e-commerce BI workspace running on a real MySQL database through a
+                read-only Express API — KPI cards, revenue and profit trends, category mix,
+                customer segments and one-click CSV or print-to-PDF reports.
+              </p>
+              <div class="project-metrics">
+                <div><b>9</b><span>pages</span></div>
+                <div><b>5</b><span>KPI cards</span></div>
+                <div><b>MySQL</b><span>read-only API</span></div>
+              </div>
+              <div class="tags">
+                <span class="tag">React 19</span><span class="tag">TypeScript</span><span class="tag">MySQL</span><span class="tag">Express</span><span class="tag">Recharts</span>
+              </div>
+              <div class="project-links">
+                <button class="link-btn" type="button" data-case="shopsmart">Read case study <span aria-hidden="true">→</span></button>
+                <a class="link-btn link-btn--ghost" href="https://github.com/itsYasar-coder/shopsmart-analytics" target="_blank" rel="noopener">Source <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+            <figure class="shot reveal" data-delay="120">
+              <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><em>shopsmart-analytics</em></div>
+              <picture>
+                <source srcset="assets/img/shopsmart-dashboard.webp" type="image/webp">
+                <img src="assets/img/shopsmart-dashboard.png" alt="ShopSmart Analytics dashboard with revenue KPIs, a sales trend chart and a revenue-by-category donut chart." width="1600" height="900" loading="lazy">
+              </picture>
+              <figcaption>Live MySQL-backed dashboard · demo data shown</figcaption>
+            </figure>
+          </article>
+
+          <!-- Sales pipeline -->
+          <article class="project reveal" data-tags="bi sql">
+            <div class="cover cover--sales" aria-hidden="true">
+              <span class="cover-badge">BI dashboard</span>
+              <svg viewBox="0 0 400 220" preserveAspectRatio="none">
+                <defs>
+                  <linearGradient id="salesBar" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#4cc9f0"/><stop offset="100%" stop-color="#4cc9f0" stop-opacity=".15"/></linearGradient>
+                  <linearGradient id="salesLine" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#2fe3a4"/><stop offset="100%" stop-color="#a78bfa"/></linearGradient>
+                </defs>
+                <g opacity=".18" stroke="#9fc4d4"><line x1="0" y1="60" x2="400" y2="60"/><line x1="0" y1="110" x2="400" y2="110"/><line x1="0" y1="160" x2="400" y2="160"/></g>
+                <g fill="url(#salesBar)">
+                  <rect x="34" y="140" width="26" height="60" rx="4"/><rect x="80" y="120" width="26" height="80" rx="4"/><rect x="126" y="132" width="26" height="68" rx="4"/><rect x="172" y="96" width="26" height="104" rx="4"/><rect x="218" y="108" width="26" height="92" rx="4"/><rect x="264" y="74" width="26" height="126" rx="4"/><rect x="310" y="86" width="26" height="114" rx="4"/><rect x="356" y="54" width="26" height="146" rx="4"/>
+                </g>
+                <path d="M47 128 L93 108 L139 120 L185 84 L231 96 L277 62 L323 74 L369 42" fill="none" stroke="url(#salesLine)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                <g fill="#2fe3a4"><circle cx="47" cy="128" r="3"/><circle cx="185" cy="84" r="3"/><circle cx="277" cy="62" r="3"/><circle cx="369" cy="42" r="4"/></g>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-topline"><span class="project-cat">BI · SQL</span><span class="project-year">2026</span></div>
+              <h3>Sales Reporting Pipeline</h3>
+              <p class="project-desc">Four inconsistent Excel exports became one Power BI dashboard — cutting month-end reporting from two days to about two hours.</p>
+              <div class="project-metrics">
+                <div><b>2d → 2h</b><span>reporting time</span></div>
+                <div><b>8k</b><span>rows modelled</span></div>
+                <div><b>400+</b><span>duplicates removed</span></div>
+              </div>
+              <div class="tags"><span class="tag">Excel</span><span class="tag">SQL</span><span class="tag">Power BI</span><span class="tag">DAX</span></div>
+              <div class="project-links">
+                <button class="link-btn" type="button" data-case="sales">Read case study <span aria-hidden="true">→</span></button>
+              </div>
+            </div>
+          </article>
+
+          <!-- SQL model -->
+          <article class="project reveal" data-delay="90" data-tags="sql">
+            <div class="cover cover--sql" aria-hidden="true">
+              <span class="cover-badge">SQL</span>
+              <svg viewBox="0 0 400 220">
+                <g fill="none" stroke="#8fb4c6" stroke-width="1.6" opacity=".7">
+                  <path d="M120 70 H175"/><path d="M175 70 V140 H120"/><path d="M245 92 V120"/><path d="M300 130 H330"/>
+                </g>
+                <g>
+                  <rect x="40" y="46" width="80" height="48" rx="8" fill="#0f2633" stroke="#2fe3a4" stroke-opacity=".55"/>
+                  <text x="56" y="68" fill="#cfe9f2" font-family="JetBrains Mono, monospace" font-size="10">customers</text>
+                  <text x="56" y="82" fill="#6f93a3" font-family="JetBrains Mono, monospace" font-size="8">PK customer_id</text>
+
+                  <rect x="175" y="46" width="70" height="48" rx="8" fill="#0f2633" stroke="#4cc9f0" stroke-opacity=".55"/>
+                  <text x="192" y="68" fill="#cfe9f2" font-family="JetBrains Mono, monospace" font-size="10">orders</text>
+                  <text x="192" y="82" fill="#6f93a3" font-family="JetBrains Mono, monospace" font-size="8">PK order_id</text>
+
+                  <rect x="175" y="118" width="80" height="48" rx="8" fill="#0f2633" stroke="#a78bfa" stroke-opacity=".55"/>
+                  <text x="192" y="140" fill="#cfe9f2" font-family="JetBrains Mono, monospace" font-size="10">order_items</text>
+                  <text x="192" y="154" fill="#6f93a3" font-family="JetBrains Mono, monospace" font-size="8">PK item_id</text>
+
+                  <rect x="300" y="106" width="62" height="48" rx="8" fill="#0f2633" stroke="#f6c453" stroke-opacity=".5"/>
+                  <text x="313" y="128" fill="#cfe9f2" font-family="JetBrains Mono, monospace" font-size="10">payments</text>
+                  <text x="313" y="142" fill="#6f93a3" font-family="JetBrains Mono, monospace" font-size="8">FK order_id</text>
+
+                  <rect x="288" y="42" width="72" height="48" rx="8" fill="#0f2633" stroke="#8fb4c6" stroke-opacity=".45"/>
+                  <text x="302" y="64" fill="#cfe9f2" font-family="JetBrains Mono, monospace" font-size="10">products</text>
+                  <text x="302" y="78" fill="#6f93a3" font-family="JetBrains Mono, monospace" font-size="8">PK product_id</text>
+                </g>
+                <text x="40" y="200" fill="#5f8493" font-family="JetBrains Mono, monospace" font-size="9">5 tables · 5 foreign keys · analytical views</text>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-topline"><span class="project-cat">SQL</span><span class="project-year">2026</span></div>
+              <h3>E-Commerce Data Model</h3>
+              <p class="project-desc">A normalised MySQL schema for a storefront — customers, products, orders, items and payments — with seed data and business queries.</p>
+              <div class="project-metrics">
+                <div><b>5</b><span>tables</span></div>
+                <div><b>5</b><span>foreign keys</span></div>
+                <div><b>10+</b><span>queries</span></div>
+              </div>
+              <div class="tags"><span class="tag">MySQL</span><span class="tag">Data modelling</span><span class="tag">Joins</span><span class="tag">Aggregations</span></div>
+              <div class="project-links">
+                <button class="link-btn" type="button" data-case="sqlmodel">Read case study <span aria-hidden="true">→</span></button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Clinic toolkit -->
+          <article class="project reveal" data-tags="python">
+            <div class="cover cover--clinic" aria-hidden="true">
+              <span class="cover-badge">Python pipeline</span>
+              <svg viewBox="0 0 400 220">
+                <g opacity=".2" stroke="#9fc4d4"><line x1="40" y1="170" x2="360" y2="170"/><line x1="40" y1="130" x2="360" y2="130"/><line x1="40" y1="90" x2="360" y2="90"/><line x1="40" y1="50" x2="360" y2="50"/></g>
+                <g fill="#4cc9f0" opacity=".85">
+                  <circle cx="70" cy="150" r="3"/><circle cx="92" cy="138" r="3"/><circle cx="115" cy="146" r="3"/><circle cx="138" cy="120" r="3"/><circle cx="160" cy="128" r="3"/><circle cx="182" cy="104" r="3"/><circle cx="205" cy="112" r="3"/><circle cx="228" cy="88" r="3"/><circle cx="250" cy="96" r="3"/><circle cx="274" cy="72" r="3"/><circle cx="297" cy="80" r="3"/><circle cx="320" cy="58" r="4"/>
+                </g>
+                <path d="M60 160 L110 142 L160 124 L210 100 L260 82 L330 48" fill="none" stroke="#2fe3a4" stroke-width="2.5" stroke-linecap="round"/>
+                <g font-family="JetBrains Mono, monospace" font-size="9" fill="#7fa4b3">
+                  <text x="44" y="196">raw leads</text><text x="168" y="196">scored 0–100</text><text x="300" y="196">outreach</text>
+                </g>
+                <g fill="#0f2633" stroke="#2fe3a4" stroke-opacity=".5">
+                  <rect x="44" y="40" width="70" height="24" rx="6"/><rect x="132" y="40" width="70" height="24" rx="6"/><rect x="220" y="40" width="70" height="24" rx="6"/><rect x="300" y="40" width="56" height="24" rx="6"/>
+                </g>
+                <g fill="#9dd8c9" font-family="JetBrains Mono, monospace" font-size="8">
+                  <text x="54" y="56">places API</text><text x="142" y="56">audit.py</text><text x="230" y="56">score</text><text x="310" y="56">message</text>
+                </g>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-topline"><span class="project-cat">Python</span><span class="project-year">2026</span></div>
+              <h3>Clinic Lead-Gen Toolkit</h3>
+              <p class="project-desc">A Python pipeline that pulls clinic data, scores websites 0–100 on conversion basics, and writes personalised outreach — built on 1,064 verified records.</p>
+              <div class="project-metrics">
+                <div><b>1,064</b><span>records</span></div>
+                <div><b>0–100</b><span>site scoring</span></div>
+                <div><b>3</b><span>output formats</span></div>
+              </div>
+              <div class="tags"><span class="tag">Python</span><span class="tag">REST APIs</span><span class="tag">CSV</span><span class="tag">Automation</span></div>
+              <div class="project-links">
+                <button class="link-btn" type="button" data-case="clinic">Read case study <span aria-hidden="true">→</span></button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Trading desk -->
+          <article class="project reveal" data-delay="90" data-tags="web">
+            <div class="cover cover--trade" aria-hidden="true">
+              <span class="cover-badge">Data app · Node.js</span>
+              <svg viewBox="0 0 400 220">
+                <g opacity=".16" stroke="#9fc4d4"><line x1="0" y1="55" x2="400" y2="55"/><line x1="0" y1="100" x2="400" y2="100"/><line x1="0" y1="145" x2="400" y2="145"/><line x1="0" y1="190" x2="400" y2="190"/></g>
+                <g stroke-width="1.4">
+                  <g stroke="#2fe3a4" fill="#2fe3a4">
+                    <rect x="40" y="86" width="10" height="52" rx="2" fill="none"/><rect x="42" y="76" width="6" height="72" rx="2"/>
+                    <rect x="76" y="70" width="10" height="44" rx="2" fill="none"/><rect x="78" y="60" width="6" height="58" rx="2"/>
+                    <rect x="148" y="92" width="10" height="48" rx="2" fill="none"/><rect x="150" y="82" width="6" height="64" rx="2"/>
+                    <rect x="220" y="58" width="10" height="40" rx="2" fill="none"/><rect x="222" y="48" width="6" height="54" rx="2"/>
+                    <rect x="292" y="74" width="10" height="36" rx="2" fill="none"/><rect x="294" y="64" width="6" height="50" rx="2"/>
+                  </g>
+                  <g stroke="#f46f6f" fill="#f46f6f">
+                    <rect x="112" y="74" width="10" height="46" rx="2" fill="none"/><rect x="114" y="86" width="6" height="52" rx="2"/>
+                    <rect x="184" y="66" width="10" height="42" rx="2" fill="none"/><rect x="186" y="76" width="6" height="50" rx="2"/>
+                    <rect x="256" y="84" width="10" height="44" rx="2" fill="none"/><rect x="258" y="94" width="6" height="52" rx="2"/>
+                    <rect x="328" y="70" width="10" height="38" rx="2" fill="none"/><rect x="330" y="78" width="6" height="46" rx="2"/>
+                  </g>
+                </g>
+                <path d="M40 132 L76 120 L112 128 L148 104 L184 112 L220 86 L256 96 L292 74 L328 84 L360 62" fill="none" stroke="#f6c453" stroke-width="2" stroke-linecap="round" opacity=".85"/>
+                <text x="40" y="205" fill="#5f8493" font-family="JetBrains Mono, monospace" font-size="9">5 pillars · weighted score · risk filters</text>
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-topline"><span class="project-cat">Data app · scoring</span><span class="project-year">2025</span></div>
+              <h3>Trading Desk</h3>
+              <p class="project-desc">A research tool that reads annual reports, earnings calls, shareholding data and price action, then scores each stock 0–100 across five weighted pillars.</p>
+              <div class="project-metrics">
+                <div><b>5</b><span>weighted pillars</span></div>
+                <div><b>0–100</b><span>composite score</span></div>
+                <div><b>5</b><span>data sources</span></div>
+              </div>
+              <div class="tags"><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">pdf-parse</span><span class="tag">XLSX</span><span class="tag">JavaScript</span></div>
+              <div class="project-links">
+                <button class="link-btn" type="button" data-case="trading">Read case study <span aria-hidden="true">→</span></button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== PROCESS ============================== -->
+    <section class="section section--alt" id="process">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span>04</span> Process</p>
+          <h2>How I approach a dataset.</h2>
+          <p class="section-sub">Same five steps whether it's 800 rows or 800,000.</p>
+        </div>
+
+        <div class="process-grid">
+          <article class="step reveal">
+            <span class="step-num">01</span>
+            <h3>Understand the question</h3>
+            <p>Who will use this, and what decision does it change? I write the question down before opening a tool.</p>
+            <div class="step-tag">Scope &amp; KPIs</div>
+          </article>
+          <article class="step reveal" data-delay="70">
+            <span class="step-num">02</span>
+            <h3>Clean &amp; validate</h3>
+            <p>Profile the data, fix types and duplicates, and reconcile totals against the source before analysing.</p>
+            <div class="step-tag">Excel · pandas</div>
+          </article>
+          <article class="step reveal" data-delay="140">
+            <span class="step-num">03</span>
+            <h3>Model in SQL</h3>
+            <p>Shape it into a schema or views that make the right answer easy to query — joins, aggregates, window functions.</p>
+            <div class="step-tag">MySQL · views</div>
+          </article>
+          <article class="step reveal" data-delay="210">
+            <span class="step-num">04</span>
+            <h3>Visualise</h3>
+            <p>One metric per chart, sensible defaults, and a layout that reads top-left to bottom-right.</p>
+            <div class="step-tag">Power BI · Tableau</div>
+          </article>
+          <article class="step reveal" data-delay="280">
+            <span class="step-num">05</span>
+            <h3>Explain &amp; act</h3>
+            <p>Three findings, the evidence behind them, and a clear next step. No 40-slide deck.</p>
+            <div class="step-tag">Story · recommendation</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== JOURNEY ============================== -->
+    <section class="section" id="journey">
+      <div class="wrap">
+        <div class="journey-grid">
+          <div class="section-head reveal">
+            <p class="eyebrow"><span>05</span> Journey</p>
+            <h2>Still early — but moving fast.</h2>
+            <p class="section-sub">A short, honest timeline of how I got here.</p>
+            <a class="btn btn-ghost btn-sm journey-cta" href="resume.html">See full resume <span aria-hidden="true">→</span></a>
+
+            <div class="journey-side">
+              <p class="journey-side-label">Roles I'm targeting</p>
+              <ul>
+                <li>Data Analyst — internship</li>
+                <li>Junior Data / BI Analyst</li>
+                <li>Reporting &amp; Insights Analyst</li>
+              </ul>
+              <p class="journey-side-note">Remote or hybrid · India · from 2027</p>
+            </div>
+          </div>
+
+          <ol class="timeline">
+            <li class="tl-item reveal">
+              <span class="tl-year">2024</span>
+              <div class="tl-card">
+                <h3>Started BCA</h3>
+                <p>Began my Bachelor of Computer Applications at Gokul Global University, and picked up Excel for coursework and record-keeping.</p>
+                <div class="tags"><span class="tag">BCA</span><span class="tag">Excel</span></div>
+              </div>
+            </li>
+            <li class="tl-item reveal" data-delay="80">
+              <span class="tl-year">2025</span>
+              <div class="tl-card">
+                <h3>SQL &amp; Python foundation</h3>
+                <p>Moved from spreadsheets to relational data — joins, aggregates, Python with pandas, and my first charts.</p>
+                <div class="tags"><span class="tag">MySQL</span><span class="tag">Python</span><span class="tag">pandas</span></div>
+              </div>
+            </li>
+            <li class="tl-item reveal" data-delay="160">
+              <span class="tl-year">2026</span>
+              <div class="tl-card">
+                <h3>Built real projects</h3>
+                <p>ShopSmart Analytics for my final year, a sales reporting pipeline, a Python lead-gen toolkit, and a normalised e-commerce database.</p>
+                <div class="tags"><span class="tag">Power BI</span><span class="tag">MySQL</span><span class="tag">Python</span></div>
+              </div>
+            </li>
+            <li class="tl-item reveal" data-delay="240">
+              <span class="tl-year">2027</span>
+              <div class="tl-card tl-card--now">
+                <h3>Graduating &amp; looking for the next step</h3>
+                <p>Graduating in May 2027. Looking for a data analyst internship or entry-level role where I can own real datasets.</p>
+                <div class="tags"><span class="tag tag--accent">Open to work</span><span class="tag">Remote / Hybrid</span></div>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== CONTACT ============================== -->
+    <section class="section contact" id="contact">
+      <div class="wrap">
+        <div class="contact-card reveal">
+          <div class="contact-copy">
+            <p class="eyebrow"><span>06</span> Contact</p>
+            <h2>Have data that should be telling you something?</h2>
+            <p class="section-sub">I'm looking for a team where I can learn from real datasets and real deadlines. Send me a message — I reply within a day.</p>
+
+            <div class="contact-rows">
+              <div class="contact-row">
+                <span class="contact-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2.5" stroke="currentColor" stroke-width="1.8"/><path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                </span>
+                <div class="contact-value">
+                  <span>Email</span>
+                  <a href="mailto:memanyasar1@gmail.com">memanyasar1@gmail.com</a>
+                </div>
+                <button class="copy-btn" id="copyEmail" type="button" data-email="memanyasar1@gmail.com" aria-label="Copy email address">
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2" stroke="currentColor" stroke-width="1.7"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+                  <span class="sr-only">Copy</span>
+                </button>
+              </div>
+
+              <div class="contact-row">
+                <span class="contact-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M4.5 9.5 12 4l7.5 5.5V19a1.5 1.5 0 0 1-1.5 1.5H6A1.5 1.5 0 0 1 4.5 19V9.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9.5 20.5v-6h5v6" stroke="currentColor" stroke-width="1.7"/></svg>
+                </span>
+                <div class="contact-value"><span>Location</span><b>Palanpur, Gujarat, India</b></div>
+                <span class="contact-note">IST · UTC+5:30</span>
+              </div>
+
+              <div class="contact-row">
+                <span class="contact-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7"/><path d="M12 7v5l3.5 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+                </span>
+                <div class="contact-value"><span>Availability</span><b>Remote / Hybrid · Internship or entry-level</b></div>
+                <span class="contact-note contact-note--open">Open</span>
+              </div>
+            </div>
+
+            <div class="contact-socials">
+              <a class="social-line" href="https://www.linkedin.com/in/yasar-memon-10829137a/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.94 8.5H3.6V21h3.34V8.5ZM5.27 3a1.95 1.95 0 1 0 0 3.9 1.95 1.95 0 0 0 0-3.9ZM21 14.06c0-3.5-1.87-5.13-4.36-5.13a3.77 3.77 0 0 0-3.41 1.87V8.5H9.9V21h3.34v-6.67c0-1.76.6-2.8 2.1-2.8 1.4 0 2.03.98 2.03 2.8V21H21v-6.94Z"/></svg>
+                linkedin.com/in/yasar-memon
+                <span aria-hidden="true">↗</span>
+              </a>
+              <a class="social-line" href="https://github.com/itsYasar-coder" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+                github.com/itsYasar-coder
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-head">
+              <span class="mono">quick_message()</span>
+              <p>This opens your email app with the message ready to send.</p>
+            </div>
+            <div class="field">
+              <label for="cf-name">Your name</label>
+              <input id="cf-name" name="name" type="text" placeholder="Priya Sharma" required autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="cf-company">Company <span>(optional)</span></label>
+              <input id="cf-company" name="company" type="text" placeholder="Acme Analytics" autocomplete="organization">
+            </div>
+            <div class="field">
+              <label for="cf-message">What's the role or project?</label>
+              <textarea id="cf-message" name="message" rows="4" placeholder="We're hiring a junior data analyst…" required></textarea>
+            </div>
+            <button class="btn btn-primary btn-block" type="submit">Compose email <span aria-hidden="true">→</span></button>
+            <p class="form-hint">Or email directly: <a href="mailto:memanyasar1@gmail.com">memanyasar1@gmail.com</a></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================== FOOTER ============================== -->
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#home" aria-label="Back to top">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 19V11M9.5 19V5M15 19v-6M20.5 19V8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+          </span>
+          <span class="brand-text">yasar<span>.analytics</span></span>
+        </a>
+        <p>Data, cleaned and made useful.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a><a href="resume.html">Resume</a>
+      </nav>
+      <div class="footer-meta">
+        <p>© <span id="year">2026</span> Yasar Memon · Palanpur, India</p>
+        <p class="footer-small">Hand-built with HTML, CSS &amp; JavaScript. No page builders.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20V5m0 0-6 6m6-6 6 6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- ============================== PROJECT MODAL ============================== -->
+  <dialog class="modal" id="projectModal" aria-label="Project case study">
+    <div class="modal-inner">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Close case study">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+      </button>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </dialog>
+
+  <!-- Case study templates -->
+  <template id="tpl-shopsmart">
+    <p class="modal-eyebrow">Case study · Final-year project · 2026</p>
+    <h2>ShopSmart Analytics</h2>
+    <p class="modal-lead">A complete e-commerce intelligence workspace — not just charts, but the database, API and export flow behind them.</p>
+    <div class="modal-facts">
+      <div><span>Role</span><b>Solo build — database, API, front end</b></div>
+      <div><span>Stack</span><b>React 19 · TypeScript · Express 5 · MySQL 8 · Recharts</b></div>
+      <div><span>Pages</span><b>9 routes · 8 workspace pages + 404</b></div>
+    </div>
+    <h3>The problem</h3>
+    <p>A small online store had its data spread across orders, products and customers with no single view of performance. Answering “how did we do this month?” meant exporting CSVs and rebuilding the same summary every time.</p>
+    <h3>What I built</h3>
+    <ul>
+      <li><b>Read-only API:</b> Express 5 over MySQL with a SELECT-only database user, so the dashboard can never write to the source.</li>
+      <li><b>Five KPI cards</b> with trend indicators and sparklines for revenue, profit, orders, products sold and average order value.</li>
+      <li><b>Analysis pages</b> for daily/weekly/monthly trends, category mix, best sellers, customer segments and fulfilment status.</li>
+      <li><b>Exports:</b> CSV downloads generated in the browser, plus a print-to-PDF report view with a custom date range.</li>
+      <li><b>Graceful fallback:</b> if the API is unreachable, the app switches to a clearly labelled demo dataset instead of breaking.</li>
+    </ul>
+    <h3>What it demonstrates</h3>
+    <p>Relational modelling, read-only API design, KPI definition, chart selection, and the front-end work needed to make data usable — not just a screenshot of a dashboard.</p>
+    <div class="modal-links">
+      <a class="btn btn-primary btn-sm" href="https://github.com/itsYasar-coder/shopsmart-analytics" target="_blank" rel="noopener">View source on GitHub ↗</a>
+    </div>
+  </template>
+
+  <template id="tpl-sales">
+    <p class="modal-eyebrow">Case study · BI reporting · 2026</p>
+    <h2>Sales Reporting Pipeline</h2>
+    <p class="modal-lead">From four messy Excel files to one trusted Power BI dashboard — two days of copy-paste became a two-hour routine.</p>
+    <div class="modal-facts">
+      <div><span>Role</span><b>Cleaning, SQL model, dashboard</b></div>
+      <div><span>Stack</span><b>Excel · SQL · Power BI · DAX</b></div>
+      <div><span>Data</span><b>~8,000 rows, four source files</b></div>
+    </div>
+    <h3>The problem</h3>
+    <p>A local retailer tracked sales in four separate Excel files with different column names, duplicate bills and dates in three different formats. Month-end reporting took two days, and the totals still didn't reconcile between files.</p>
+    <h3>What I did</h3>
+    <ol>
+      <li><b>Cleaned in Excel:</b> removed 400+ duplicate bills, normalised names with TRIM/PROPER, converted every date to <code>YYYY-MM-DD</code>, and mapped product codes with XLOOKUP.</li>
+      <li><b>Modelled in SQL:</b> loaded a clean staging table and created three views — monthly sales, top products and region summary — so every report used the same definitions.</li>
+      <li><b>Visualised in Power BI:</b> a single page with four KPIs, a revenue trend, a top-five product chart, month/region/category slicers and drill-through to bill-level detail.</li>
+    </ol>
+    <pre class="code-block"><code>-- monthly sales view
+SELECT DATE_FORMAT(bill_date, '%Y-%m') AS month,
+       region,
+       SUM(amount)  AS sales,
+       COUNT(*)     AS bills
+FROM   sales_clean
+GROUP  BY 1, 2;</code></pre>
+    <h3>The result</h3>
+    <ul>
+      <li>Reporting dropped from roughly <b>two days to two hours</b> per month.</li>
+      <li>The owner checks slow-moving products weekly instead of monthly.</li>
+      <li>Two decisions came straight from the dashboard: stop stocking two dead SKUs, and push one combo offer.</li>
+    </ul>
+    <p class="modal-note">Honest note: at ~8k rows this runs entirely on free tools. No warehouse needed at this scale — and pretending otherwise would be over-engineering.</p>
+  </template>
+
+  <template id="tpl-sqlmodel">
+    <p class="modal-eyebrow">Case study · Data modelling · 2026</p>
+    <h2>E-Commerce Data Model</h2>
+    <p class="modal-lead">A relational backbone for a storefront — designed so revenue, repeat customers and stock risk are simple queries instead of spreadsheet gymnastics.</p>
+    <div class="modal-facts">
+      <div><span>Role</span><b>Schema design, seed data, queries</b></div>
+      <div><span>Stack</span><b>MySQL 8 · SQL</b></div>
+      <div><span>Tables</span><b>customers, products, orders, order_items, payments</b></div>
+    </div>
+    <h3>The problem</h3>
+    <p>Most beginner “sales datasets” are a single flat table. That hides the real work: an order can contain many products, payments happen separately, and customers repeat over time. Flat data makes revenue and repeat-purchase analysis fragile.</p>
+    <h3>What I built</h3>
+    <ul>
+      <li>Five tables with primary keys, foreign keys and sensible data types (<code>DECIMAL</code> for money, <code>DATE</code> for dates).</li>
+      <li>Seed data covering customers, product categories, multi-item orders and payment status.</li>
+      <li>Analytical queries: monthly revenue, top products by quantity, repeat customers, average order value and low-stock products.</li>
+      <li>Joins written to preserve orders that have no payment yet — a common source of silently wrong totals.</li>
+    </ul>
+    <pre class="code-block"><code>SELECT c.customer_id,
+       c.name,
+       COUNT(DISTINCT o.order_id) AS orders,
+       SUM(oi.quantity * p.price) AS lifetime_value
+FROM   customers c
+JOIN   orders o       ON o.customer_id = c.customer_id
+JOIN   order_items oi ON oi.order_id   = o.order_id
+JOIN   products p     ON p.product_id  = oi.product_id
+GROUP  BY c.customer_id, c.name
+HAVING orders &gt; 1
+ORDER  BY lifetime_value DESC;</code></pre>
+    <h3>What it demonstrates</h3>
+    <p>Normalisation, referential integrity, and the difference between “the query runs” and “the totals are right”.</p>
+  </template>
+
+  <template id="tpl-clinic">
+    <p class="modal-eyebrow">Case study · Python automation · 2026</p>
+    <h2>Clinic Lead-Gen Toolkit</h2>
+    <p class="modal-lead">A repeatable pipeline for a real, boring problem: checking hundreds of local businesses for a usable web presence.</p>
+    <div class="modal-facts">
+      <div><span>Role</span><b>Scripting, data collection, scoring</b></div>
+      <div><span>Stack</span><b>Python · Google Places API · CSV · NPI Registry</b></div>
+      <div><span>Scale</span><b>1,064 verified records</b></div>
+    </div>
+    <h3>The problem</h3>
+    <p>Manually opening hundreds of clinic websites to check whether they have a working phone link, contact form or mobile layout doesn't scale — and the worst sites are the ones most worth finding first.</p>
+    <h3>What I built</h3>
+    <ul>
+      <li><b>Collection:</b> a Python script pulls businesses by niche and city from the Google Places API, with an OpenStreetMap fallback for regions where coverage is better.</li>
+      <li><b>Audit:</b> each website is scored 0–100 on conversion-critical basics — click-to-call, contact form, mobile viewport, page weight signals — not vanity metrics.</li>
+      <li><b>Prioritisation:</b> the lead CSV is sorted worst-first, so the first row is the strongest prospect.</li>
+      <li><b>Outreach:</b> generates a personalised email, WhatsApp message and call script per prospect, based on the specific defects found.</li>
+      <li><b>Seed data:</b> 1,064 verified dentist records from the US NPI Registry, used to test the pipeline without API spend.</li>
+    </ul>
+    <h3>What it demonstrates</h3>
+    <p>Practical Python, working with external APIs, scoring logic, and turning raw records into an operational queue — the same skills behind any lead or risk-scoring model.</p>
+    <p class="modal-note">Honest note: this is a lead-generation tool, not a predictive model. The scoring is rule-based and deliberately explainable.</p>
+  </template>
+
+  <template id="tpl-trading">
+    <p class="modal-eyebrow">Case study · Scoring engine · 2025</p>
+    <h2>Trading Desk</h2>
+    <p class="modal-lead">A stock research tool that turns unstructured documents and price data into one explainable 0–100 score — with timing built in, not bolted on.</p>
+    <div class="modal-facts">
+      <div><span>Role</span><b>Data pipeline, scoring model, dashboard</b></div>
+      <div><span>Stack</span><b>Node.js · Express · pdf-parse · XLSX · JavaScript</b></div>
+      <div><span>Inputs</span><b>Annual reports, concalls, shareholding, price history</b></div>
+    </div>
+    <h3>The problem</h3>
+    <p>Most screeners rank quality but ignore timing. A great company in a downtrend can outrank a decent one at a good entry point — and a stock that has already gone parabolic looks “strong” precisely when the risk is highest. Scoring strength without penalising extension produces the wrong answer.</p>
+    <h3>What I built</h3>
+    <ul>
+      <li><b>Document ingestion:</b> parses annual report / MD&amp;A text, earnings-call transcripts, shareholding CSVs and two years of daily candles, using <code>pdf-parse</code> and <code>xlsx</code> where needed.</li>
+      <li><b>Five weighted pillars</b> — technical 30%, fundamental 30%, annual report 15%, shareholding 15%, concall 10% — each scored 0–100.</li>
+      <li><b>Missing-data handling:</b> a pillar with no source data is marked “no data” and excluded from the average, rather than silently scored zero.</li>
+      <li><b>Timing-aware verdicts:</b> “extended — do not chase”, “hold off — good stock, bad timing” and similar labels, with −15 and −30 penalties for high quality in a downtrend or parabolic price action.</li>
+      <li><b>Hard risk filters:</b> audit red flags, promoter pledge above 10%, promoter holding decline and sustained FII selling.</li>
+      <li><b>Confidence score</b> kept separate from the score itself: data completeness × how much the pillars agree.</li>
+    </ul>
+    <h3>Why it matters</h3>
+    <p>The hard part isn't the weighted average — it's deciding what to do when data is missing, how to stop a strong trend from hiding risk, and how to show the evidence behind every number. Those are the same questions behind any scoring model.</p>
+    <p class="modal-note">Honest note: this is a research tool, not investment advice. It ranks what the evidence currently says; the decision stays with the user.</p>
+  </template>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yasar Memon — Data Analyst Resume</title>
+  <meta name="description" content="Resume of Yasar Memon, a data analyst in training (BCA, 2027) working with SQL, Python, Excel and Power BI.">
+  <meta name="robots" content="index, follow">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/resume.css">
+</head>
+<body>
+
+  <div class="toolbar">
+    <a class="back" href="index.html">← Back to portfolio</a>
+    <button class="print-btn" type="button" onclick="window.print()">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 8V3h10v5M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><rect x="7" y="14" width="10" height="7" rx="1" stroke="currentColor" stroke-width="1.8"/></svg>
+      Print / Save as PDF
+    </button>
+  </div>
+
+  <main class="page" id="resume">
+    <header class="resume-head">
+      <div>
+        <h1>Yasar Memon</h1>
+        <p class="role">Data Analyst · SQL · Python · Power BI</p>
+      </div>
+      <div class="contact">
+        <span>Palanpur, Gujarat, India</span>
+        <span><a href="mailto:memanyasar1@gmail.com">memanyasar1@gmail.com</a></span>
+        <span><a href="https://linkedin.com/in/yasar-memon-10829137a" target="_blank" rel="noopener">linkedin.com/in/yasar-memon</a></span>
+        <span><a href="https://github.com/itsYasar-coder" target="_blank" rel="noopener">github.com/itsYasar-coder</a></span>
+      </div>
+    </header>
+
+    <section class="block">
+      <h2>Profile</h2>
+      <p>
+        Final-year BCA student (graduating May 2027) focused on data analytics. I clean and validate
+        messy datasets, model them in SQL, and build dashboards in Power BI, Tableau and Python that
+        answer specific business questions. Comfortable owning a project end to end — from raw CSV to
+        a report someone actually uses. Looking for a data analyst internship or entry-level role,
+        remote or hybrid.
+      </p>
+    </section>
+
+    <section class="block">
+      <h2>Education</h2>
+      <div class="entry">
+        <div class="entry-head">
+          <h3>Bachelor of Computer Applications (BCA)</h3>
+          <span class="period">2024 – 2027</span>
+        </div>
+        <p class="sub">Gokul Global University · Expected graduation: May 2027</p>
+        <p class="small">Relevant areas: database management, programming fundamentals, information systems.</p>
+      </div>
+    </section>
+
+    <section class="block">
+      <h2>Projects</h2>
+
+      <div class="entry">
+        <div class="entry-head">
+          <h3>ShopSmart Analytics <span class="tagline">— E-commerce BI workspace</span></h3>
+          <span class="period">2026</span>
+        </div>
+        <p class="stack">React 19 · TypeScript · Express 5 · MySQL 8 · Recharts</p>
+        <ul>
+          <li>Built a nine-page analytics workspace covering revenue, profit, orders, products, categories and customer segments.</li>
+          <li>Designed a read-only REST API over MySQL with a SELECT-only database user, plus a labelled demo-data fallback when the API is offline.</li>
+          <li>Implemented KPI cards with trend indicators, category mix and best-seller charts, CSV export and print-to-PDF reports.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <h3>Sales Reporting Pipeline <span class="tagline">— Excel → SQL → Power BI</span></h3>
+          <span class="period">2026</span>
+        </div>
+        <p class="stack">Excel · SQL · Power BI · DAX</p>
+        <ul>
+          <li>Consolidated four inconsistent Excel exports (~8,000 rows) into one clean reporting model.</li>
+          <li>Removed 400+ duplicate bills, normalised dates and product codes, and created three SQL views for monthly sales, top products and region summary.</li>
+          <li>Cut month-end reporting from roughly two days to two hours with a single-page Power BI dashboard and drill-through to bill detail.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <h3>Trading Desk <span class="tagline">— stock scoring engine</span></h3>
+          <span class="period">2025</span>
+        </div>
+        <p class="stack">Node.js · Express · pdf-parse · XLSX · JavaScript</p>
+        <ul>
+          <li>Built a research pipeline that ingests annual reports, earnings-call transcripts, shareholding CSVs and two years of daily price data.</li>
+          <li>Designed a five-pillar 0–100 scoring model with weighted pillars, timing penalties and hard risk filters; missing data is excluded rather than scored zero.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <h3>Clinic Lead-Gen Toolkit <span class="tagline">— Python data pipeline</span></h3>
+          <span class="period">2026</span>
+        </div>
+        <p class="stack">Python · Google Places API · CSV · Automation</p>
+        <ul>
+          <li>Built a pipeline that collects business records by niche and city, then scores each website 0–100 on conversion basics such as click-to-call, contact forms and mobile layout.</li>
+          <li>Prioritises leads worst-site-first and generates personalised email, WhatsApp and call scripts from the detected issues.</li>
+          <li>Tested against 1,064 verified dentist records from the US NPI Registry.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <h3>E-Commerce Data Model <span class="tagline">— relational schema</span></h3>
+          <span class="period">2026</span>
+        </div>
+        <p class="stack">MySQL · Data modelling · SQL</p>
+        <ul>
+          <li>Designed a normalised five-table schema (customers, products, orders, order items, payments) with primary and foreign keys.</li>
+          <li>Wrote analytical queries for monthly revenue, repeat customers, average order value and low-stock products, including orders without payments.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block">
+      <h2>Skills</h2>
+      <div class="skill-grid">
+        <div class="skill-group">
+          <h3>Analysis</h3>
+          <p>Excel (Pivot Tables, XLOOKUP, Power Query), SQL (joins, aggregations, window functions), Python (pandas, NumPy), data cleaning, data validation, descriptive statistics</p>
+        </div>
+        <div class="skill-group">
+          <h3>Visualisation</h3>
+          <p>Power BI (DAX, Power Query), Tableau, KPI design, dashboard layout, drill-through, data storytelling</p>
+        </div>
+        <div class="skill-group">
+          <h3>Data &amp; tools</h3>
+          <p>MySQL 8, relational modelling, REST APIs and JSON, CSV/ETL workflows, Git &amp; GitHub, Jupyter Notebook, MySQL Workbench, VS Code</p>
+        </div>
+        <div class="skill-group">
+          <h3>Also</h3>
+          <p>React + TypeScript for data-heavy interfaces, Recharts, responsive report design, Google Sheets, Figma</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block block--last">
+      <h2>Additional</h2>
+      <div class="two-col">
+        <p><b>Availability:</b> Remote or hybrid · internship or entry-level · from 2027</p>
+        <p><b>Currently learning:</b> advanced SQL, DAX, statistics for analytics</p>
+      </div>
+    </section>
+
+    <footer class="resume-foot">
+      <span>Portfolio: <a href="index.html">yasar-analytics</a></span>
+      <span>Updated December 2026</span>
+    </footer>
+  </main>
+
+  <p class="print-hint">Tip: choose “Save as PDF” in the print dialog to download this resume.</p>
+</body>
+</html>
